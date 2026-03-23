@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Product Cards</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f3f5f9;
+        }
+
+        /* header */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 50px;
+            align-items: center;
+        }
+
+        .header h2 {
+            color: #4a6cf7;
+        }
+
+        .menu {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .grid-btn {
+            background: #4a6cf7;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+        }
+
+        .menu button,
+        select {
+            padding: 8px 12px;
+            border: none;
+            border-radius: 8px;
+            background: #e9ecf7;
+        }
+
+        .search {
+            padding: 8px;
+            border-radius: 20px;
+            border: 1px solid #ccc;
+        }
+
+        /* grid */
+        .container {
+            width: 1200px;
+            margin: auto;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        /* card */
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: #ff4da6;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        .heart {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: white;
+            padding: 8px;
+            border-radius: 50%;
+        }
+
+        .card-body {
+            padding: 15px;
+        }
+
+        .price {
+            float: right;
+            color: #4a6cf7;
+            font-weight: bold;
+        }
+
+        .category {
+            background: #4ac0e0;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            display: inline-block;
+            margin: 10px 0;
+        }
+
+        .star {
+            color: orange;
+        }
+
+        .bottom {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 10px;
+        }
+
+        .icons i {
+            background: #eef1f8;
+            padding: 8px;
+            border-radius: 50%;
+            margin-right: 5px;
+        }
+
+        .btn {
+            background: #4eacde;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h2>Product Cards Design</h2>
+
+        <div class="menu">
+            <button class="grid-btn"><i class="fa fa-th"></i> Grid</button>
+            <button><i class="fa fa-list"></i> List</button>
+            <select>
+                <option>All Categories</option>
+            </select>
+            <select>
+                <option>Sort by</option>
+            </select>
+            <input class="search" placeholder="Search products">
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="grid">
+
+            <!-- 1 -->
+            <div class="card">
+                <span class="badge">NEW</span>
+                <div class="heart"><i class="fa fa-heart"></i></div>
+                <img
+                    src="data:image/jpeg;base64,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">
+                <div class="card-body">
+                    <h4>Wireless Headphones <span class="price">$89.99</span></h4>
+                    <div class=" btn btn-info">Electronics</div>
+                    <p>Leather Garment Duffle + Free Crossbody Bag</p>
+                    <div class="star">⭐⭐⭐⭐ (128)</div>
+                    <div class="bottom">
+                        <div class="icons">
+                            <i class="fa fa-eye"></i>
+                            <i class="fa fa-rotate"></i>
+                        </div>
+                        <button class="btn"><i class="fa fa-cart-shopping"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="card">
+                <div class="heart"><i class="fa fa-heart"></i></div>
+                <img
+                    src="data:image/jpeg;base64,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">
+                <div class="card-body">
+                    <h4>Dress <span class="price">$59.99</span></h4>
+                    <div class="btn btn-info">Electronics</div>
+                    <p>Crepe Wedding Dress with Gauntlet Sleeves</p>
+                    <div class="star">⭐⭐⭐⭐ (86)</div>
+                    <div class="bottom">
+                        <div class="icons">
+                            <i class="fa fa-eye"></i>
+                            <i class="fa fa-rotate"></i>
+                        </div>
+                        <button class="btn"><i class="fa fa-cart-shopping"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="card">
+                <span class="badge">NEW</span>
+                <div class="heart"><i class="fa fa-heart"></i></div>
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab">
+                <div class="card-body">
+                    <h4>Cotton T-Shirt <span class="price">$24.99</span></h4>
+                    <div class="btn btn-info">Clothing</div>
+                    <p>Comfortable cotton shirt.</p>
+                    <div class="star">⭐⭐⭐⭐ (215)</div>
+                    <div class="bottom">
+                        <div class="icons">
+                            <i class="fa fa-eye"></i>
+                            <i class="fa fa-rotate"></i>
+                        </div>
+                        <button class="btn"><i class="fa fa-cart-shopping"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 -->
+            <div class="card">
+                <div class="heart"><i class="fa fa-heart"></i></div>
+                <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8">
+                <div class="card-body">
+                    <h4>Water Bottle <span class="price">$19.99</span></h4>
+                    <div class="btn btn-info">Home</div>
+                    <p>Stainless steel bottle.</p>
+                    <div class="star">⭐⭐⭐⭐ (342)</div>
+                    <div class="bottom">
+                        <div class="icons">
+                            <i class="fa fa-eye"></i>
+                            <i class="fa fa-rotate"></i>
+                        </div>
+                        <button class="btn"><i class="fa fa-cart-shopping"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5 -->
+            <div class="card">
+                <div class="heart"><i class="fa fa-heart"></i></div>
+                <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad">
+                <div class="card-body">
+                    <h4>Wireless Charging Pad <span class="price">$29.99</span></h4>
+                    <div class="btn btn-info">Electronics</div>
+                    <p>Fast wireless charger.</p>
+                    <div class="star">⭐⭐⭐⭐ (94)</div>
+                    <div class="bottom">
+                        <div class="icons">
+                            <i class="fa fa-eye"></i>
+                            <i class="fa fa-rotate"></i>
+                        </div>
+                        <button class="btn"><i class="fa fa-cart-shopping"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6 -->
+            <div class="card">
+                <span class="badge">NEW</span>
+                <div class="heart"><i class="fa fa-heart"></i></div>
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348">
+                <div class="card-body">
+                    <h4>Skincare Set <span class="price">$79.99</span></h4>
+                    <div class="btn btn-info">Beauty</div>
+                    <p>Premium skincare product.</p>
+                    <div class="star">⭐⭐⭐⭐ (178)</div>
+                    <div class="bottom">
+                        <div class="icons">
+                            <i class="fa fa-eye"></i>
+                            <i class="fa fa-rotate"></i>
+                        </div>
+                        <button class="btn"><i class="fa fa-cart-shopping"></i> Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>

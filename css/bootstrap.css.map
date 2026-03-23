@@ -1,0 +1,83 @@
+*{
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* រចនាផ្នែក Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.add-btn {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* រចនាតារាង */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background-color: #2c3e50; /* ពណ៌ខ្មៅក្រម៉ៅ */
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* រចនារូបភាព Profile */
+.profile-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+/* រចនាប៊ូតុងក្នុង Action */
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.action-buttons button {
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.view-btn { background-color: #007bff; } /* ពណ៌ខៀវ */
+.edit-btn { background-color: #28a745; } /* ពណ៌បៃតង */
+.delete-btn { background-color: #dc3545; } /* ពណ៌ក្រហម */
+
+.action-buttons button:hover {
+    opacity: 0.8;
+}

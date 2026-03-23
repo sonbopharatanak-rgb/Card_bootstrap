@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="js/bootstrap.esm.js">
+</head>
+
+<body>
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Student List Table</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+
+    <body class="bg-gray-50 p-10">
+
+        <div class="max-w-6xl mx-auto bg-white p-6 rounded-lg shadow-sm">
+            <div class="flex justify-between items-center mb-6">
+                <h1 class="text-3xl font-bold text-green-700">List Student</h1>
+                <button class="border border-gray-300 px-4 py-2 rounded text-gray-600 hover:bg-gray-100 transition">
+                    + Add Student
+                </button>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-green-100 text-green-800 border-b">
+                            <th class="p-4 font-semibold text-center">Stu-#</th>
+                            <th class="p-4 font-semibold">Stu-Name</th>
+                            <th class="p-4 font-semibold">Stu-Sex</th>
+                            <th class="p-4 font-semibold">Stu-Phone</th>
+                            <th class="p-4 font-semibold">Stu-Profile</th>
+                            <th class="p-4 font-semibold text-center">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-gray-700">
+                        <tr class="border-b hover:bg-gray-50 transition">
+                            <td class="p-4 text-center">001</td>
+                            <td class="p-4">Nita</td>
+                            <td class="p-4">Female</td>
+                            <td class="p-4">096345689</td>
+                            <td class="p-4">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgVfHORQFLyUf_rNove-xUmxIskDeMJ63REz_YIMQ6S0vCyQdkBvJos4igKspvCgpqnpy8h0xM--1uckzZIxDgyoHy37-MowkF-YzvVx8&s=10"
+                                    alt="profile" class="w-10 h-10 rounded shadow-sm">
+                            </td>
+                            <td class="p-4 text-center">
+                                <div class="flex justify-center gap-2">
+                                    <button
+                                        class="bg-blue-500 text-white px-3 py-1 rounded text-sm font-medium">view</button>
+                                    <button
+                                        class="bg-yellow-500 text-white px-3 py-1 rounded text-sm font-medium">edit</button>
+                                    <button
+                                        class="bg-red-500 text-white px-3 py-1 rounded text-sm font-medium">delete</button>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr class="border-b bg-gray-50/30 hover:bg-gray-50 transition">
+                            <td class="p-4 text-center">002</td>
+                            <td class="p-4">Chan</td>
+                            <td class="p-4">Male</td>
+                            <td class="p-4">01224567</td>
+                            <td class="p-4">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb5Decds-UVv2WjkikvDiFKr8mGZ8tqIljBHfTC6hwXjVYreKq_0-uDQZu1KFDVpmlZD17kpJYgvZXZguYPa6VM_owZcjVPM8AOs1C2A&s"
+                                    alt="profile" class="w-10 h-10 rounded shadow-sm">
+                            </td>
+                            <td class="p-4 text-center">
+                                <div class="flex justify-center gap-2">
+                                    <button
+                                        class="bg-blue-500 text-white px-3 py-1 rounded text-sm font-medium">view</button>
+                                    <button
+                                        class="bg-yellow-400 text-white px-3 py-1 rounded text-sm font-medium">edit</button>
+                                    <button
+                                        class="bg-red-500 text-white px-3 py-1 rounded text-sm font-medium">delete</button>
+                                </div>
+                            </td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </body>
+
+    </html>
+</body>
+
+</html>

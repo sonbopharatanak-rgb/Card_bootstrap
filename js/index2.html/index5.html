@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+<style>
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        font-size: 16px;
+    }
+</style>
+
+<body>
+    <div class="container mt-5 p-3">
+        <div class="d-flex justify-content-between ">
+            <h3>បញ្ជីផលិតផល</h3>
+            <button type="button" data-bs-toggle="modal" data-bs-target="#clickModal"
+                class="btn btn-danger text-black fw-bold">បន្ថែមផលិតផល</button>
+        </div>
+
+
+        <div class="modal" id="clickModal">
+
+            <div class="modal-dialog">
+
+                <div class="modal-centent">
+
+                    <div class="modal-header">
+
+                        <h5 class="modal-title"></h5>
+
+                        <button class=""></button>
+                    </div>
+
+                    <div class="modal-body ">
+                        <form action="">
+                            <div>
+                                <input type="form-control" type="text" name="" placeholder="បញ្ជីឈ្មោះផលិតផល">
+
+                            </div>
+                        </form>
+
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">បិទ</button>
+                        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">រក្សាទុក</button>
+                    </div>
+                </div>
+
+            </div>
+
+
+        </div>
+        <table class="table mt-5 talble-bordered align-middle">
+            <thead>
+                <tr>
+                    <th>Pro-code</th>
+                    <th>Pro-name</th>
+                    <th>Price</th>
+                    <th>Stock</th>
+                    <th>Status</th>
+                    <th>Date</th>
+                    <th>Image</th>
+                    <th>Action</th>
+                </tr>
+
+            </thead>
+            <tbody>
+                <tr>
+                    <td>001</td>
+                    <td>លេចៀម</td>
+                    <td>30$</td>
+                    <td>10</td>
+                    <td>មានក្នុងឃ្លាំង</td>
+                    <td>23-2-2026</td>
+                    <td><img src="data:image/jpeg;base64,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"
+                            alt="" width="80px"></td>
+                    <td class="">
+                        <a href="" class="btn btn-primary">View</a>
+                        <a href="" class="btn btn-dark">Delete</a>
+                        <a href="" class="btn btn-danger">Edit</a>
+                    </td>
+
+                </tr>
+            </tbody>
+        </table>
+</body>
+
+</html>
